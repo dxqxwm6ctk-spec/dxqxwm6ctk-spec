@@ -116,6 +116,7 @@ A ride app for private university students in Jordan: students request on-campus
 - **Maps** — OpenStreetMap · geolocation and live tracking
 - **Deployment** — Railway · Netlify · Docker · App Store Connect · Google Play Console
 - **Tools** — Git · GitHub Actions · Postman · n8n
+- **Environments** — Windows (in depth) · macOS · Linux · WSL · virtual machines
 
 ---
 
