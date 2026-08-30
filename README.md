@@ -9,7 +9,7 @@
 </div>
 
 <div align="center">
-  <a href="https://alhasanfarag.netlify.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://alhasanfaragdev.netlify.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
   <a href="https://play.google.com/store/apps/developer?id=Alhasan+Labs"><b>Google Play</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/alhasan-farag-93b719397"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:alhasanfarg3@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
@@ -46,7 +46,7 @@ A full delivery product for home gas cylinders in Jordan, built in 2026 with a f
 - **Deployment** — Railway, as one production stack: PostGIS-enabled PostgreSQL, Redis, and the API
 - **Status** — running in production; both apps build against the live environment
 
-[Repository](https://github.com/dxqxwm6ctk-spec/gasgo_new) · [Screens and write-up](https://alhasanfarag.netlify.app/#works)
+[Repository](https://github.com/dxqxwm6ctk-spec/gasgo_new) · [Screens and write-up](https://alhasanfaragdev.netlify.app/#works)
 
 ### Block Siege — published mobile game
 
@@ -149,7 +149,7 @@ Both verifiable on Credly.
 
 Open for internships, freelance work, and collaboration.
 
-[alhasanfarg3@gmail.com](mailto:alhasanfarg3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alhasan-farag-93b719397) · [Telegram](https://t.me/alhasanfarag1) · [Portfolio](https://alhasanfarag.netlify.app)
+[alhasanfarg3@gmail.com](mailto:alhasanfarg3@gmail.com) · [LinkedIn](https://www.linkedin.com/in/alhasan-farag-93b719397) · [Telegram](https://t.me/alhasanfarag1) · [Portfolio](https://alhasanfaragdev.netlify.app)
 
 <div align="center">
   <sub>Amman, Jordan — building things that ship</sub>
