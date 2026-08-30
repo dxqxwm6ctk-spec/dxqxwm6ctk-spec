@@ -46,7 +46,7 @@ A full delivery product for home gas cylinders in Jordan, built in 2026 with a f
 - **Deployment** — Railway, as one production stack: PostGIS-enabled PostgreSQL, Redis, and the API
 - **Status** — running in production; both apps build against the live environment
 
-[Repository](https://github.com/dxqxwm6ctk-spec/gasgo_new) · [Screens and write-up](https://alhasanfaragdev.netlify.app/#works)
+[Screens and write-up](https://alhasanfaragdev.netlify.app/#works)
 
 ### Block Siege — published mobile game
 
@@ -79,7 +79,7 @@ An e-commerce storefront serving customers in Jordan: browsing, cart and order p
 - **Stack** — TypeScript · React · Netlify
 - **Status** — live
 
-[cloudtoys.netlify.app](https://cloudtoys.netlify.app) · [Repository](https://github.com/dxqxwm6ctk-spec/CloudToys)
+[cloudtoys.netlify.app](https://cloudtoys.netlify.app)
 
 ### Unimove — campus transit app
 
