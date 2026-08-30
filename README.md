@@ -112,14 +112,18 @@ A ride app for private university students in Jordan: students request on-campus
 - **Database** — PostgreSQL · Prisma · Firebase Realtime Database
 - **Game** — Unity · C#
 - **Maps** — OpenStreetMap · geolocation and live tracking
-- **Deployment** — Railway · Netlify · Docker · Google Play Console
+- **Deployment** — Railway · Netlify · Docker · App Store Connect · Google Play Console
 - **Tools** — Git · GitHub Actions · Postman · n8n
 
 ---
 
 ## Release Engineering
 
-Publishing is part of the build, not a step bolted on after it. On Google Play that means signed AAB/APK releases with Play App Signing, store listing and ASO assets, the Data Safety form and policy declarations, internal/closed/open testing tracks, staged production rollouts, and post-launch crash and update management.
+Publishing is part of the build, not a step bolted on after it. I take releases through both stores.
+
+**Apple App Store** — Xcode archive, validate and upload through App Store Connect, with certificates, provisioning profiles and capabilities kept in order. TestFlight for internal and external testers, Beta App Review before an external group goes live. App Review Guidelines in practice: App Privacy details, in-app account deletion, permission purpose strings, export compliance. Screenshots per device class, localized metadata, phased release — and rejections read properly and resubmitted, not guessed at.
+
+**Google Play** — signed AAB/APK releases with Play App Signing, store listing and ASO assets, the Data Safety form and policy declarations, internal/closed/open testing tracks, staged production rollouts, and post-launch crash and update management.
 
 ---
 
