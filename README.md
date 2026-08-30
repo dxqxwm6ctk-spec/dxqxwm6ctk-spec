@@ -99,6 +99,7 @@ A ride app for private university students in Jordan: students request on-campus
 - **Location-based products** — map pinning, live position streams, route context
 - **Business dashboards** — the operator side of a product, not only the customer side
 - **E-commerce and learning platforms** — storefronts and structured content on the web
+- **Telegram bots** — webhook services with real conversation state, not command scripts
 
 <!-- Nothing is on this list without a project behind it. That's the whole rule. -->
 
@@ -109,6 +110,7 @@ A ride app for private university students in Jordan: students request on-campus
 - **Mobile** — Flutter · Dart · Android
 - **Web** — React · TypeScript · Tailwind CSS
 - **Backend** — NestJS · Node.js · REST · socket.io
+- **Bots** — Telegram Bot API · webhooks · inline keyboards · deep links · n8n
 - **Database** — PostgreSQL · Prisma · Firebase Realtime Database
 - **Game** — Unity · C#
 - **Maps** — OpenStreetMap · geolocation and live tracking
