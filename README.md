@@ -90,7 +90,7 @@ A strategy board game, live on Google Play. Deploy your pieces, then box in your
 
 - **Role** — solo: game, art direction, publishing
 - **Platform** — Android
-- **Stack** — Unity · C#
+- **Stack** — Flutter · Dart · Supabase
 - **Status** — live on Google Play
 
 [Google Play](https://play.google.com/store/apps/details?id=com.onesec.late.onesecondlate)
