@@ -10,6 +10,7 @@
 
 <div align="center">
   <a href="https://alhasanfaragdev.netlify.app"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://apps.apple.com/jo/developer/alhasan-farag/id6806400782?l=ar"><b>App Store</b></a> &nbsp;·&nbsp;
   <a href="https://play.google.com/store/apps/developer?id=Alhasan+Labs"><b>Google Play</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/alhasan-farag-93b719397"><b>LinkedIn</b></a> &nbsp;·&nbsp;
   <a href="mailto:alhasanfarg3@gmail.com"><b>Email</b></a> &nbsp;·&nbsp;
@@ -22,13 +23,26 @@
 
 I build mobile apps that reach production, and the platforms that run behind them.
 
-Most of my work is Flutter on the front, a typed API and a real database behind it, and an admin dashboard someone actually runs the business from. I publish to Google Play under **Alhasan Labs**, treat Arabic-first RTL as a design decision rather than a translation pass, and I'm studying Software Engineering in Amman (expected 2028).
+Most of my work is Flutter on the front, a typed API and a real database behind it, and an admin dashboard someone actually runs the business from. I also make games in Unity. I publish on the App Store under **Alhasan Farag** and on Google Play under **Alhasan Labs**, treat Arabic-first RTL as a design decision rather than a translation pass, and I'm studying Software Engineering in Amman (expected 2028).
 
 What I care about is the part side projects usually skip: the state nobody planned for, the empty screen, the order that fails halfway, the release that still has to go out on a Tuesday.
 
 ---
 
 ## Featured Work
+
+### Emberfin — underwater arcade game
+
+<img src="assets/emberfin.jpg" alt="Emberfin title lit up in a dark sea" width="100%">
+
+The sea went dark. You are a small fish that eats light: eat what is smaller, avoid what is not, and choose a new power every time you grow. 216 dives across eighteen seas, five playable fish, in English and Arabic.
+
+- **Role** — solo: game design, code, art pipeline
+- **Platform** — Android / iOS, by touch, keyboard, mouse or gamepad
+- **Stack** — Unity 6 · C# · URP · Blender
+- **Status** — complete, store release on the way
+
+[Screens](https://alhasanfaragdev.netlify.app/#project-emberfin)
 
 ### GasGo — home gas delivery platform
 
@@ -44,13 +58,35 @@ A full delivery product for home gas cylinders in Jordan, built in 2026 with a f
 - **Platform** — Android / iOS (Flutter) with web dashboards
 - **Stack** — Flutter · Dart · NestJS · Prisma · PostgreSQL · socket.io · OpenStreetMap · Docker
 - **Deployment** — Railway, as one production stack: PostGIS-enabled PostgreSQL, Redis, and the API
-- **Status** — running in production; both apps build against the live environment
+- **Status** — both apps live on the App Store and Google Play
 
-[Screens and write-up](https://alhasanfaragdev.netlify.app/#works)
+[GasGo Customer — App Store](https://apps.apple.com/jo/app/gasgo-jo/id6806400779?l=ar) &nbsp;·&nbsp; [GasGo Customer — Google Play](https://play.google.com/store/apps/details?id=com.gasgo.customer)<br>
+[GasGo Driver — App Store](https://apps.apple.com/jo/app/gasgo-driver-jo/id6806401394?l=ar) &nbsp;·&nbsp; [GasGo Driver — Google Play](https://play.google.com/store/apps/details?id=com.gasgo.driver) &nbsp;·&nbsp; [Screens & write-up](https://alhasanfaragdev.netlify.app/#project-gazGo)
+
+### WattWise — AI energy agent
+
+<img src="assets/wattwise.jpg" alt="WattWise 3D house waiting for approval to turn off the bedroom AC" width="100%">
+
+An AI agent that cuts a building's electricity use, and asks before it switches anything off. Give it a goal; it plans the steps, reads one power meter and the room sensors, spots waste, asks for approval, switches the load, then checks the saving on the meter. The safety rules live in code, outside the language model.
+
+- **Role** — built with team AI Geeks for RoboCraft 2.0.0, organized by IEEE RAS at Jadara University (green economy and energy track)
+- **Platform** — web dashboard, 3D house, Flutter phone app, ESP32 sensor kit
+- **Stack** — Python · FastAPI · SQLite · Flutter · ESP32
+- **Status** — competition entry; the online demo runs on simulated data
+
+[Live demo](https://wattwise-79dq.onrender.com/index.html)
+
+### Three Arabic-first apps, live on the App Store
+
+| App | What it does | Stack |
+|---|---|---|
+| [**Sakina**](https://apps.apple.com/jo/app/id6839736048?l=ar) | A calm Quran app: the full Mushaf, recitation, tafsir and prayer times, offline | Flutter · SQLite |
+| [**Thimmah**](https://apps.apple.com/us/app/thimmah-%D8%B0%D9%85-%D8%A9/id6811123305) | Who owes you, who you owe, and where your money goes | Flutter · Firebase |
+| [**Ramz**](https://apps.apple.com/jo/app/id6847371701?l=ar) | Scan and create QR codes, with history that never leaves the phone | Flutter · StoreKit |
 
 ### Block Siege — published mobile game
 
-A strategic block-defense game, live on Google Play. Tower-defense mechanics with siege combat, a dark-fantasy visual identity, and a full release cycle behind it: signed build, store listing, policy compliance, production rollout.
+A strategy board game, live on Google Play. Deploy your pieces, then box in your opponent's to capture them. Quick matches, 2v2 teams and a daily puzzle, with a full release cycle behind it: signed build, store listing, policy compliance, production rollout.
 
 - **Role** — solo: game, art direction, publishing
 - **Platform** — Android
@@ -81,6 +117,7 @@ An e-commerce storefront serving customers in Jordan: browsing, cart and order p
 
 [cloudtoys.netlify.app](https://cloudtoys.netlify.app)
 
+<!--
 ### Unimove — campus transit app
 
 A ride app for private university students in Jordan: students request on-campus shuttle rides, and fleet leaders assign buses to loading zones in real time. Sign-in is restricted to university Microsoft accounts through Entra ID.
@@ -89,12 +126,14 @@ A ride app for private university students in Jordan: students request on-campus
 - **Platform** — mobile
 - **Stack** — Flutter · Microsoft Entra ID
 - **Status** — built in 2026, not publicly listed
+-->
 
 ---
 
 ## What I Build
 
-- **Mobile applications** — Flutter, Arabic-first RTL, published to Google Play
+- **Mobile applications** — Flutter, Arabic-first RTL, published to the App Store and Google Play
+- **Games** — Unity and C#, from the art pipeline to the store listing
 - **Delivery and logistics platforms** — orders, drivers, live tracking, role-based operations
 - **Location-based products** — map pinning, live position streams, route context
 - **Business dashboards** — the operator side of a product, not only the customer side
@@ -107,12 +146,12 @@ A ride app for private university students in Jordan: students request on-campus
 
 ## Tech Stack
 
-- **Mobile** — Flutter · Dart · Android
+- **Mobile** — Flutter · Dart · Android · iOS
 - **Web** — React · TypeScript · Tailwind CSS
 - **Backend** — NestJS · Node.js · REST · socket.io
 - **Bots** — Telegram Bot API · webhooks · inline keyboards · deep links · n8n
 - **Database** — PostgreSQL · Prisma · Firebase Realtime Database
-- **Game** — Unity · C#
+- **Game** — Unity · C# · URP · Blender
 - **Maps** — OpenStreetMap · geolocation and live tracking
 - **Deployment** — Railway · Netlify · Docker · App Store Connect · Google Play Console
 - **Tools** — Git · GitHub Actions · Postman · n8n
