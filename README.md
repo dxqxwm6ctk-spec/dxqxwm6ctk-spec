@@ -89,6 +89,19 @@ An AI agent that cuts a building's electricity use, and asks before it switches 
 
 [Live demo](https://wattwise-79dq.onrender.com/index.html)
 
+### Skillora — student skill exchange
+
+<img src="assets/skillora.jpg" alt="Skillora landing page in Arabic, with a skill match card" width="100%">
+
+A web platform where students trade skills instead of paying for courses: teach an hour of what you know, learn an hour of what you don't. Matches with a score, then request, accept, chat, complete and review, with an admin dashboard behind it.
+
+- **Role** — built in a team of four for the Web Engineering course at Isra University, 2026
+- **Platform** — web, Arabic, phone and desktop
+- **Stack** — ASP.NET Core · C# · EF Core · PostgreSQL · Firebase Auth
+- **Status** — university project, hosted online
+
+[Live demo](https://skillora-shoj.onrender.com/) · [Screens](https://alhasanfaragdev.netlify.app/#project-skillora)
+
 ### Three Arabic-first apps, live on the App Store
 
 | App | What it does | Stack |
