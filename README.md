@@ -63,6 +63,19 @@ A full delivery product for home gas cylinders in Jordan, built in 2026 with a f
 [GasGo Customer — App Store](https://apps.apple.com/jo/app/gasgo-jo/id6806400779?l=ar) &nbsp;·&nbsp; [GasGo Customer — Google Play](https://play.google.com/store/apps/details?id=com.gasgo.customer)<br>
 [GasGo Driver — App Store](https://apps.apple.com/jo/app/gasgo-driver-jo/id6806401394?l=ar) &nbsp;·&nbsp; [GasGo Driver — Google Play](https://play.google.com/store/apps/details?id=com.gasgo.driver) &nbsp;·&nbsp; [Screens & write-up](https://alhasanfaragdev.netlify.app/#project-gazGo)
 
+### Qarya Farm — a Jordanian village farm game
+
+<img src="assets/qarya-farm.jpg" alt="Qarya Farm: grandparents by a stone house, a market stall and vegetable beds" width="100%">
+
+Your grandfather left you land, a stone house and a stubborn donkey. Plant, press your own oil, bake in the taboon, and bring a whole village back to life at your own pace. 7 crops, 26 recipes, a story in six chapters, four seasons, Ramadan and Eid. Plays offline, in Arabic.
+
+- **Role** — game design, code, art pipeline
+- **Platform** — Android / iOS
+- **Stack** — Unity 6 · C# · URP
+- **Status** — store release on the way
+
+[Screens](https://alhasanfaragdev.netlify.app/#project-qaryaFarm)
+
 ### WattWise — AI energy agent
 
 <img src="assets/wattwise.jpg" alt="WattWise 3D house waiting for approval to turn off the bedroom AC" width="100%">
